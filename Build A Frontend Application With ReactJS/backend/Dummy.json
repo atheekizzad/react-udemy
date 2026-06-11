@@ -1,0 +1,43 @@
+[
+  {
+    "id": "2",
+    "name": "aa",
+    "description": "a",
+    "price": "12",
+    "quantity": "1",
+    "image": "https://images.unsplash.com/photo-1695048133142-1a20484d2569",
+    "isFeatured": true
+  },
+  {
+    "name": "Samsung",
+    "description": "Smart OS",
+    "price": "14300",
+    "quantity": "3",
+    "image": "https://images.unsplash.com/photo-1511707171634-5f897ff02aa9",
+    "isFeatured": true
+  },
+  {
+    "name": "Apple",
+    "description": "14OS",
+    "price": "56784",
+    "quantity": "2",
+    "image": "https://images.unsplash.com/photo-1512499617640-c74ae3a79d37",
+    "isFeatured": false
+  },
+  {
+    "name": "Apple",
+    "description": "15OS",
+    "price": "76784",
+    "quantity": "20",
+    "image": "https://images.unsplash.com/photo-1598327105666-5b89351aff97",
+    "isFeatured": false
+  },
+  {
+    "name": "Apple Me",
+    "description": "17 OS",
+    "price": "96784",
+    "quantity": "15",
+    "image": "https://images.unsplash.com/photo-1510557880182-3d4d3cba35a5",
+    "isFeatured": false
+  }
+]
